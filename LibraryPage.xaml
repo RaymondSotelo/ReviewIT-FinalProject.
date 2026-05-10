@@ -3,35 +3,32 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="ReviewIT.LibraryPage"
              Title="Your Library">
-    <VerticalStackLayout
-        Padding="30,0"
-        Spacing="25">
 
-        <CollectionView x:Name="displayLibrary">
+    <VerticalStackLayout Padding="30" Spacing="25">
+
+        <CollectionView x:Name="displayLibrary"
+                        SelectionMode="Single"
+                        SelectionChanged="OnItemSelected">
+
             <CollectionView.ItemsLayout>
-                <LinearItemsLayout
-                    Orientation="Vertical"
-                    ItemSpacing="10"/>
+                <LinearItemsLayout Orientation="Vertical" ItemSpacing="10"/>
             </CollectionView.ItemsLayout>
+
             <CollectionView.ItemTemplate>
                 <DataTemplate>
-                    <Frame Padding="15" BackgroundColor="#4d3ebc" >
+                    <Frame Padding="15" BackgroundColor="#4d3ebc">
                         <VerticalStackLayout>
-
-                            <Label  
-                                Text="{Binding question}"
-                                FontSize="18"
-                                Padding="10"/>
-
+                            <Label Text="{Binding question}"
+                                   FontSize="18"
+                                   Padding="10"
+                                   TextColor="White"/>
                         </VerticalStackLayout>
                     </Frame>
                 </DataTemplate>
             </CollectionView.ItemTemplate>
         </CollectionView>
 
-        <Button
-            Text="Return"
-            Clicked="OnReturn"/>
+        <Button Text="Return" Clicked="OnReturn"/>
 
     </VerticalStackLayout>
 </ContentPage>

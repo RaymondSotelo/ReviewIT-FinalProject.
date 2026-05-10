@@ -1,34 +1,62 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\MAUI .NET Act\\ReviewIT\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|d:\\maui .net act\\reviewit\\createqna.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:createqna.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|d:\\maui .net act\\reviewit\\librarypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\librarypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:librarypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|d:\\maui .net act\\reviewit\\modules\\questions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:modules\\questions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|d:\\maui .net act\\reviewit\\librarypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:librarypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|d:\\maui .net act\\reviewit\\createqna.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:createqna.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|d:\\maui .net act\\reviewit\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|d:\\maui .net act\\reviewit\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\modules\\appdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:modules\\appdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\questiondetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:questiondetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\questiondetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:questiondetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\librarypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:librarypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\modules\\questions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:modules\\questions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\createqna.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:createqna.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\createqna.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:createqna.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\user\\source\\repos\\it-elec2-reviewit-finalproject\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,106 +66,188 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 13,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CreateQnA.xaml",
-              "DocumentMoniker": "D:\\MAUI .NET Act\\ReviewIT\\CreateQnA.xaml",
-              "RelativeDocumentMoniker": "CreateQnA.xaml",
-              "ToolTip": "D:\\MAUI .NET Act\\ReviewIT\\CreateQnA.xaml",
-              "RelativeToolTip": "CreateQnA.xaml",
-              "ViewState": "AgIAABEAAAAAAAAAAAAAABoAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-03T06:09:05.9Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "LibraryPage.xaml",
-              "DocumentMoniker": "D:\\MAUI .NET Act\\ReviewIT\\LibraryPage.xaml",
-              "RelativeDocumentMoniker": "LibraryPage.xaml",
-              "ToolTip": "D:\\MAUI .NET Act\\ReviewIT\\LibraryPage.xaml",
-              "RelativeToolTip": "LibraryPage.xaml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-03T06:42:27.408Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-09T18:27:10.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppData.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\Modules\\AppData.cs",
+              "RelativeDocumentMoniker": "Modules\\AppData.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\Modules\\AppData.cs",
+              "RelativeToolTip": "Modules\\AppData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T18:13:25.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GlobalXmlns.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\GlobalXmlns.cs",
+              "RelativeDocumentMoniker": "GlobalXmlns.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\GlobalXmlns.cs",
+              "RelativeToolTip": "GlobalXmlns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T18:07:43.037Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Questions.cs",
-              "DocumentMoniker": "D:\\MAUI .NET Act\\ReviewIT\\Modules\\Questions.cs",
-              "RelativeDocumentMoniker": "Modules\\Questions.cs",
-              "ToolTip": "D:\\MAUI .NET Act\\ReviewIT\\Modules\\Questions.cs",
-              "RelativeToolTip": "Modules\\Questions.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T07:29:57.179Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-09T18:05:33.766Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
+              "Title": "QuestionDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\QuestionDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "QuestionDetailPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\QuestionDetailPage.xaml.cs",
+              "RelativeToolTip": "QuestionDetailPage.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvzEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T17:35:45.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QuestionDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\QuestionDetailPage.xaml",
+              "RelativeDocumentMoniker": "QuestionDetailPage.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\QuestionDetailPage.xaml",
+              "RelativeToolTip": "QuestionDetailPage.xaml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAUwEkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-09T17:35:19.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T17:06:35.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateQnA.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\CreateQnA.xaml",
+              "RelativeDocumentMoniker": "CreateQnA.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\CreateQnA.xaml",
+              "RelativeToolTip": "CreateQnA.xaml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-03T06:09:05.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LibraryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\LibraryPage.xaml",
+              "RelativeDocumentMoniker": "LibraryPage.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\LibraryPage.xaml",
+              "RelativeToolTip": "LibraryPage.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-03T06:42:27.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Questions.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\Modules\\Questions.cs",
+              "RelativeDocumentMoniker": "Modules\\Questions.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\Modules\\Questions.cs",
+              "RelativeToolTip": "Modules\\Questions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T07:29:57.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "LibraryPage.xaml.cs",
-              "DocumentMoniker": "D:\\MAUI .NET Act\\ReviewIT\\LibraryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\LibraryPage.xaml.cs",
               "RelativeDocumentMoniker": "LibraryPage.xaml.cs",
-              "ToolTip": "D:\\MAUI .NET Act\\ReviewIT\\LibraryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\LibraryPage.xaml.cs",
               "RelativeToolTip": "LibraryPage.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-03T06:47:40.718Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 11,
               "Title": "CreateQnA.xaml.cs",
-              "DocumentMoniker": "D:\\MAUI .NET Act\\ReviewIT\\CreateQnA.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\CreateQnA.xaml.cs",
               "RelativeDocumentMoniker": "CreateQnA.xaml.cs",
-              "ToolTip": "D:\\MAUI .NET Act\\ReviewIT\\CreateQnA.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\CreateQnA.xaml.cs",
               "RelativeToolTip": "CreateQnA.xaml.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAowB8AAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBgAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T06:23:25.773Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-03T06:23:25.773Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "MainPage.xaml",
-              "DocumentMoniker": "D:\\MAUI .NET Act\\ReviewIT\\MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\MainPage.xaml",
               "RelativeDocumentMoniker": "MainPage.xaml",
-              "ToolTip": "D:\\MAUI .NET Act\\ReviewIT\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\MainPage.xaml",
               "RelativeToolTip": "MainPage.xaml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-03T01:35:28.064Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-03T01:35:28.064Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "D:\\MAUI .NET Act\\ReviewIT\\MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "MainPage.xaml.cs",
-              "ToolTip": "D:\\MAUI .NET Act\\ReviewIT\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\IT-ELEC2-ReviewIT-FinalProject\\MainPage.xaml.cs",
               "RelativeToolTip": "MainPage.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBUAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T01:56:38.815Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-03T01:56:38.815Z"
             }
           ]
         },

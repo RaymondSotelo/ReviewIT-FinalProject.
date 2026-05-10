@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ReviewIT.QuestionDetailPage"
+             Title="Question Details">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+
+            <!-- Question Section -->
+            <Frame BackgroundColor="#f0f0f0" CornerRadius="10">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="QUESTION" FontSize="12" FontAttributes="Bold" TextColor="Gray"/>
+
+                    <!-- View Mode Label -->
+                    <Label x:Name="lblQuestion" FontSize="20" TextColor="Black" IsVisible="True"/>
+
+                    <!-- Edit Mode Entry (Hidden by default) -->
+                    <Entry x:Name="editQuestion" FontSize="20" TextColor="Black" IsVisible="False"/>
+                </VerticalStackLayout>
+            </Frame>
+
+             <!-- Answer Section -->
+            <Frame x:Name="answerFrame" BackgroundColor="#e8f5e9" CornerRadius="10" IsVisible="False">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="ANSWER" FontSize="12" FontAttributes="Bold" TextColor="Gray"/>
+
+                         <!-- View Mode Label -->
+                    <Label x:Name="lblAnswer" FontSize="20" TextColor="#2e7d32" FontAttributes="Bold" IsVisible="True"/>
+
+                    <!-- Edit Mode Entry (Hidden by default) -->
+                    <Entry x:Name="editAnswer" FontSize="20" TextColor="#2e7d32" IsVisible="False"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Reveal Action Button -->
+            <Button x:Name="btnReveal" 
+                    Text="Reveal Answer" 
+                    Clicked="OnRevealClicked"
+                    BackgroundColor="#4d3ebc" 
+                    TextColor="White"/>
+
+            <!-- Edit/Save Action Buttons -->
+            <Button x:Name="btnEdit" 
+                    Text="Edit Question" 
+                    Clicked="OnEditClicked"
+                    BackgroundColor="Orange" 
+                    TextColor="White"/>
+
+            <Button x:Name="btnSave" 
+                    Text="Save Changes" 
+                    Clicked="OnSaveClicked"
+                    BackgroundColor="Green" 
+                    TextColor="White"
+                    IsVisible="False"/>
+
+            <!-- Delete Action Button -->
+            <Button x:Name="btnDelete"
+                    Text="Delete this Question" 
+                    Clicked="OnDeleteClicked"
+                    BackgroundColor="#ff5252" 
+                    TextColor="White"
+                    Margin="0,20,0,0"/>
+
+            <!-- Navigation Button -->
+            <Button Text="Back to Library" 
+                     Clicked="OnBackClicked"
+                    BackgroundColor="Gray" 
+                    TextColor="White"
+                    Margin="0,10,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

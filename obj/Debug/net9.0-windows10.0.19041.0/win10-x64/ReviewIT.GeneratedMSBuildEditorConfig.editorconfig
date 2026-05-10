@@ -8,7 +8,7 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = ReviewIT
-build_property.ProjectDir = D:\MAUI .NET Act\ReviewIT\
+build_property.ProjectDir = C:\Users\User\Source\Repos\IT-ELEC2-ReviewIT-FinalProject\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTAotOptimizerEnabled = true
@@ -22,49 +22,55 @@ build_property.CsWinRTUseWindowsUIXamlProjections = false
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[D:/MAUI .NET Act/ReviewIT/App.xaml]
+[C:/Users/User/Source/Repos/IT-ELEC2-ReviewIT-FinalProject/App.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.App.xaml
 build_metadata.AdditionalFiles.TargetPath = App.xaml
 build_metadata.AdditionalFiles.RelativePath = App.xaml
 
-[D:/MAUI .NET Act/ReviewIT/AppShell.xaml]
+[C:/Users/User/Source/Repos/IT-ELEC2-ReviewIT-FinalProject/AppShell.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
 build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
 
-[D:/MAUI .NET Act/ReviewIT/CreateQnA.xaml]
+[C:/Users/User/Source/Repos/IT-ELEC2-ReviewIT-FinalProject/CreateQnA.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.CreateQnA.xaml
 build_metadata.AdditionalFiles.TargetPath = CreateQnA.xaml
 build_metadata.AdditionalFiles.RelativePath = CreateQnA.xaml
 
-[D:/MAUI .NET Act/ReviewIT/LibraryPage.xaml]
+[C:/Users/User/Source/Repos/IT-ELEC2-ReviewIT-FinalProject/LibraryPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.LibraryPage.xaml
 build_metadata.AdditionalFiles.TargetPath = LibraryPage.xaml
 build_metadata.AdditionalFiles.RelativePath = LibraryPage.xaml
 
-[D:/MAUI .NET Act/ReviewIT/LoginPage.xaml]
+[C:/Users/User/Source/Repos/IT-ELEC2-ReviewIT-FinalProject/LoginPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.LoginPage.xaml
 build_metadata.AdditionalFiles.TargetPath = LoginPage.xaml
 build_metadata.AdditionalFiles.RelativePath = LoginPage.xaml
 
-[D:/MAUI .NET Act/ReviewIT/MainPage.xaml]
+[C:/Users/User/Source/Repos/IT-ELEC2-ReviewIT-FinalProject/MainPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.MainPage.xaml
 build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
 build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
 
-[D:/MAUI .NET Act/ReviewIT/Resources/Styles/Colors.xaml]
+[C:/Users/User/Source/Repos/IT-ELEC2-ReviewIT-FinalProject/QuestionDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.QuestionDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = QuestionDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = QuestionDetailPage.xaml
+
+[C:/Users/User/Source/Repos/IT-ELEC2-ReviewIT-FinalProject/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.Resources.Styles.Colors.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
 
-[D:/MAUI .NET Act/ReviewIT/Resources/Styles/Styles.xaml]
+[C:/Users/User/Source/Repos/IT-ELEC2-ReviewIT-FinalProject/Resources/Styles/Styles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml

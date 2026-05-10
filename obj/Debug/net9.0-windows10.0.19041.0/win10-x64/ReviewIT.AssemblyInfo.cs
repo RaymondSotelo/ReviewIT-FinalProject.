@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReviewIT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+d79a8d7bf2e0f6ab61cf6750ab3792136fddcbc7")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReviewIT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReviewIT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
